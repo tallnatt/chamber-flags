@@ -15,9 +15,10 @@
 - **Text:** `"BORING!!"` (`8.4 × 31.2 mm`, `0.6 mm` recessed) on the outward-facing `Z = 0` paddle surface opposite the probe
 
 ## Recommended Print Settings
+- **Material:** **PETG** (Safety Orange `#FF5E00` body + Black `#141414` text; avoid standard PLA or CF-filled filaments due to Z-layer brittleness under bolt impact)
 - **Orientation:** Flat on the build plate (`Z = 0` face down, **no supports needed**)
-- **Material:** Bright orange/yellow/red **PETG**, **ASA**, or **ABS** (or tough PLA+ for light range use)
-- **Walls / Infill:** `4+` perimeters and `40–100%` infill for probe shear strength
+- **Walls / Infill:** `5–6` perimeters and `50–100%` infill for Z-layer shear strength at the probe base
+- **Cooling:** Low/minimal part-cooling fan near the upper end of your PETG nozzle temperature range for maximum layer adhesion
 
 ## Preview
 ![Grand Power Stribog SP10A3 Chamber Flag Preview](SP10A3_Chamber_Flag_Preview.png)
